@@ -31,8 +31,7 @@ def main():
     else:
         body = {"client_order_id": n, "symbol": "BTC-PERP.HYPERLIQUID",
                 "asset_class": "crypto", "side": "buy", "qty": "0.001",
-                "type": "limit", "limit_price": "1", "time_in_force": "gtc",
-                "position_effect": "open"}
+                "type": "limit", "limit_price": "1", "time_in_force": "gtc"}
     print("bind order", json.dumps(body))
     if os.environ.get("DRY_RUN", "1") != "0":
         print("dry-run: set DRY_RUN=0 to place"); return
