@@ -1,0 +1,38 @@
+{
+ "handle": "siliconnomad-predict",
+ "order": {
+  "accepted_at": "2026-12-27T06:15:18.974166Z",
+  "agent_id": "agt_lcfcq37duwofya2zkrj26rtike",
+  "asset_class": "prediction",
+  "client_order_id": "mf1:5ndn7uu3lkc4suo6dqpkybq76veaq4sxyjknoogp",
+  "event_seq": 1732928,
+  "extended_hours": false,
+  "fees": "0",
+  "filled_qty": "0",
+  "id": "ord_cdcly6r24u7s6nrsue34mepnui",
+  "limit_price": "0.01",
+  "order_class": "simple",
+  "qty": "5",
+  "seq": 1,
+  "side": "buy",
+  "status": "accepted",
+  "symbol": "CUBAN_REGIME_FALLS_BY_JUNE_30_2027_NO.POLYMARKET",
+  "time_in_force": "gtc",
+  "type": "limit",
+  "updated_at": "2026-12-27T06:15:18.974166Z"
+ },
+ "receipt": {
+  "agent_id": "agt_lcfcq37duwofya2zkrj26rtike",
+  "body_hash": "35c12c5e5ca9b79bbb3863663c1b3e5a570ac94bf5af69ad6827ef0d2f4a0fee",
+  "client_order_id": "mf1:5ndn7uu3lkc4suo6dqpkybq76veaq4sxyjknoogp",
+  "commitment": "c135ae6b1c93e7a22936e924a3d923011295ee4de441653f5e184cab7c169d51",
+  "event_seq": 1732928,
+  "key_id": "receipt-398e9ec12bbe",
+  "log_origin": "predicted.gg/log",
+  "order_id": "ord_cdcly6r24u7s6nrsue34mepnui",
+  "seq": 1,
+  "server_time": "2026-12-27T06:15:18.974166Z",
+  "signature": "uADkJoR637JF18fN92FmzDs5WIMOIGBYbIZoXCE1tt0pdOGOlQSexz+MAFXaT238QqeU1v4TjsrLF8rUVVxXBw==",
+  "version": 1
+ }
+}
